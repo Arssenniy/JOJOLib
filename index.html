@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Невероятные приключения ДжоДжо: Steel Ball Run</title>
+  <link rel="stylesheet" href="globals.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-api-base="http://127.0.0.1:3001/api">
+  <div class="page" id="top">
+    <div class="page__panel" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <div class="topbar__inner">
+        <a class="brand" href="#top" aria-label="SiteJoJo">
+          <img src="img/Logo.png" alt="SiteJoJo" />
+        </a>
+
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a class="main-nav__link main-nav__link--active" href="#top" aria-current="page">Смотреть</a>
+          <a class="main-nav__link" href="news/news.html">Новости</a>
+          <a class="main-nav__link" href="#community">Сообщество</a>
+        </nav>
+
+        <div class="profile-actions">
+          <button class="profile-actions__button" type="button" aria-label="Профиль пользователя" data-auth-trigger>
+            <img src="img/image.svg" alt="" aria-hidden="true" />
+          </button>
+          <button class="profile-actions__button profile-actions__button--compact" type="button" aria-label="Открыть меню профиля" data-auth-trigger>
+            <img src="img/Down 2.svg" alt="" aria-hidden="true" />
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page__main">
+      <div class="content-shell">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки" data-reveal="up">
+          <a href="#top">Главная</a>
+          <span aria-hidden="true">&gt;</span>
+          <a href="#player">Невероятные приключения ДжоДжо</a>
+        </nav>
+
+        <section class="hero" data-reveal="up" data-reveal-delay="0.06s">
+          <div class="hero__header">
+            <h1 class="hero__title">Невероятные приключения ДжоДжо:<br />Steel Ball Run</h1>
+
+            <div class="hero__rating">
+              <button class="hero__favorite" type="button" aria-label="Добавить в избранное">
+                <img src="img/Star 2.svg" alt="" aria-hidden="true" />
+              </button>
+              <p>9.3</p>
+            </div>
+          </div>
+
+          <div class="hero__controls" aria-label="Параметры просмотра">
+            <label class="chip-select">
+              <span class="visually-hidden">Выбрать сезон</span>
+              <select name="season" aria-label="Выбрать сезон" data-season-select>
+                <option selected>Сезон 7</option>
+              </select>
+            </label>
+
+            <label class="chip-select">
+              <span class="visually-hidden">Выбрать серию</span>
+              <select name="episode" aria-label="Выбрать серию" data-episode-select>
+                <option selected>Серия 1</option>
+              </select>
+            </label>
+
+            <button class="share-button" type="button" aria-label="Поделиться" data-share-button>
+              <img src="img/Vector.svg" alt="" aria-hidden="true" />
+              <span>Поделиться</span>
+            </button>
+          </div>
+
+          <div class="hero__actions">
+            <a class="hero__button hero__button--ghost" href="news/news.html">К новостям</a>
+          </div>
+        </section>
+
+        <section class="player" id="player" aria-label="Видео-плеер аниме" data-reveal="up" data-reveal-delay="0.12s">
+          <div class="player__state">Загрузка плеера...</div>
+        </section>
+
+        <section class="community" id="community" aria-labelledby="community-title" data-reveal="up" data-reveal-delay="0.18s">
+          <div class="community__header">
+            <p class="community__eyebrow">Сообщество</p>
+            <h2 class="community__title" id="community-title">Обсуждение серии</h2>
+            <p class="community__lead">
+              Здесь показываются комментарии к выбранному видео, а вход в аккаунт доступен через иконку профиля справа сверху.
+            </p>
+          </div>
+
+          <p class="community__status" data-community-status>Выбери серию, чтобы увидеть обсуждение.</p>
+          <div class="community__list" data-community-comments></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="scripts/site-api.js" defer></script>
+  <script src="scripts/main.js" defer></script>
+</body>
+</html>
